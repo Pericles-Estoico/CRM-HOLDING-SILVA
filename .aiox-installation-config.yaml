@@ -1,0 +1,13 @@
+installation:
+  mode: project-development
+  detected_at: '2026-05-24T09:14:41.128Z'
+repository:
+  url: https://github.com/SynkraAI/aiox-core.git
+  auto_detect: true
+framework:
+  source: git-clone
+  version: 5.2.9
+  location: .
+git_ignore_rules:
+  mode: project-development
+  ignore_framework_files: true

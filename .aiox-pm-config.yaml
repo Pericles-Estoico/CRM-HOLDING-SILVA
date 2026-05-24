@@ -1,0 +1,8 @@
+pm_tool:
+  type: local
+  configured_at: '2026-05-24T09:14:41.132Z'
+  config: {}
+sync_behavior:
+  auto_sync_on_status_change: true
+  create_tasks_on_story_creation: false
+  bidirectional_sync: false
